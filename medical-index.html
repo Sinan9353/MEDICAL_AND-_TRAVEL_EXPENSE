@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Medical & Travel Expense Request</title>
+<link rel="stylesheet" href="medical-travel-expense.css" />
+</head>
+<body>
+<div class="page-box">
+  <header>
+    <div class="left-side">
+      <img src="logo.jpg.jpeg" class="logo" alt="Logo" />
+    </div>
+
+    <div class="center-info">
+      <p>333 Broadway</p>
+      <p>Winnipeg, MB R3C 4W3</p>
+      <p>Phone: (204) 954-4321</p>
+      <p>Toll Free: 1-855-954-4321</p>
+      <p>wcb.mb.ca</p>
+    </div>
+
+    <div class="top-right">
+      <h1>Medical & Travel Expense Request</h1>
+      <div class="ref-box">
+        Claim No.
+        <strong id="claimNumber">20042047</strong>
+      </div>
+    </div>
+  </header>
+
+  <hr />
+
+  <p class="top-note">
+    Madeleine Willson requested reimbursement for the following medical
+    and/or travel expenses.
+  </p>
+
+
+  <section class="block">
+    <h2>Prescription Drugs</h2>
+    <div class="ctrls">
+      <input type="text" id="drugName" placeholder="Drug Name" />
+      <input type="date" id="purchaseDate" />
+      <input type="date" id="prescriptionDate" />
+      <input type="text" id="doctor" placeholder="Healthcare Provider" />
+      <input type="number" id="amount" placeholder="Paid Amount" />
+      <button id="addPrescription">Add</button>
+    </div>
+    <table class="cost-list">
+      <thead>
+        <tr>
+          <th>Drug Name</th>
+          <th>Date Purchased</th>
+          <th>Prescription Date</th>
+          <th>Healthcare Provider</th>
+          <th>Paid Amount</th>
+        </tr>
+      </thead>
+      <tbody id="prescriptionBody"></tbody>
+    </table>
+  </section>
+
+  
+  <section class="block">
+    <h2>Over-the-Counter Drugs</h2>
+    <div class="ctrls">
+      <input type="text" id="otcDrugName" placeholder="Drug Name" />
+      <input type="date" id="otcPurchaseDate" />
+      <input type="number" id="otcAmount" placeholder="Paid Amount" />
+      <input type="text" id="sellerName" placeholder="Seller Name" />
+      <input type="text" id="reason" placeholder="Reason" />
+      <button id="addOTC">Add</button>
+    </div>
+    <table class="cost-list">
+      <thead>
+        <tr>
+          <th>Drug Name</th>
+          <th>Date Purchased</th>
+          <th>Paid Amount</th>
+          <th>Seller</th>
+          <th>Reason</th>
+        </tr>
+      </thead>
+      <tbody id="otcBody"></tbody>
+    </table>
+  </section>
+
+  
+  <section class="block">
+    <h2>Bandages, Braces or Other Medical Supplies</h2>
+    <div class="ctrls">
+      <input type="text" id="itemName" placeholder="Item Purchased" />
+      <input type="date" id="itemDate" />
+      <select id="prescribed">
+        <option value="">Was Prescribed?</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+      <input type="number" id="itemAmount" placeholder="Paid Amount" />
+      <input type="text" id="itemSeller" placeholder="Seller Name" />
+      <button id="addSupply">Add</button>
+    </div>
+    <table class="cost-list">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Date</th>
+          <th>Prescribed</th>
+          <th>Amount</th>
+          <th>Seller</th>
+        </tr>
+      </thead>
+      <tbody id="supplyBody"></tbody>
+    </table>
+  </section>
+
+  
+  <section class="block">
+    <h2>Parking for Medical Appointments</h2>
+    <div class="ctrls">
+      <input type="text" id="parkingAddress" placeholder="Healthcare Provider Address" />
+      <input type="date" id="parkingDate" />
+      <input type="number" id="parkingAmount" placeholder="Paid Amount" />
+      <input type="text" id="meterNumber" placeholder="Meter Number" />
+      <button id="addParking">Add</button>
+    </div>
+    <table class="cost-list">
+      <thead>
+        <tr>
+          <th>Address</th>
+          <th>Date</th>
+          <th>Amount</th>
+          <th>Meter</th>
+        </tr>
+      </thead>
+      <tbody id="parkingBody"></tbody>
+    </table>
+  </section>
+
+ 
+  <section class="block">
+    <h2>Mileage to Medical Appointments</h2>
+    <div class="ctrls">
+      <input type="date" id="appointmentDate" />
+      <input type="text" id="hospitalAddress" placeholder="Healthcare Provider Address" />
+      <input type="text" id="workplaceAddress" placeholder="Workplace Address" />
+      <input type="text" id="kmTravelled" placeholder="Round Trip KM" />
+      <button id="addMileage">Add</button>
+    </div>
+    <table class="cost-list">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Provider</th>
+          <th>Workplace</th>
+          <th>KM</th>
+        </tr>
+      </thead>
+      <tbody id="mileageBody"></tbody>
+    </table>
+  </section>
+
+ 
+  <section class="block">
+    <h2>Bus or Taxi Fare</h2>
+    <div class="ctrls">
+      <input type="date" id="travelDate" />
+      <input type="text" id="startingPoint" placeholder="Starting Point" />
+      <input type="text" id="destination" placeholder="Healthcare Provider" />
+      <select id="transportType">
+        <option value="">Transport</option>
+        <option>Bus</option>
+        <option>Taxi</option>
+      </select>
+      <input type="number" id="travelFare" placeholder="Fare" />
+      <button id="addTravel">Add</button>
+    </div>
+    <table class="cost-list">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Start</th>
+          <th>Destination</th>
+          <th>Transport</th>
+          <th>Fare</th>
+        </tr>
+      </thead>
+      <tbody id="travelBody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <hr />
+    <p class="privacy">
+      <input type="checkbox" value="">
+      I understand that the Privacy Notice applies to the personal
+      information collected in this document.
+    </p>
+    <div class="page-footer">
+      Worker App ID: 712041&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </div>
+  </footer>
+</div>
+
+<script src="medical-and-travel-expense.js"></script>
+</body>
+</html>
