@@ -54,15 +54,7 @@ function deleteLastPrescription() {
     displayPrescription();
   }
 }
-
-function clearPrescription() {
-  document.getElementById("drugName").value = "";
-  document.getElementById("prescriptionDate").value = "";
-  document.getElementById("purchaseDate").value = "";
-  document.getElementById("doctor").value = "";
-  document.getElementById("amount").value = "";
-  document.getElementById("drugName").focus();
-}
+ 
 const otcDrugs = [];
 const addOTCButton = document.getElementById("addOTC");
 const otcBody = document.getElementById("otcBody");
@@ -120,14 +112,7 @@ function deleteLastOTC() {
   }
 }
 
-function clearOTC() {
-  document.getElementById("otcDrugName").value = "";
-  document.getElementById("otcPurchaseDate").value = "";
-  document.getElementById("otcAmount").value = "";
-  document.getElementById("sellerName").value = "";
-  document.getElementById("reason").value = "";
-  document.getElementById("otcDrugName").focus();
-}
+
 
 const medicalSupplies = [];
 const addSupplyButton = document.getElementById("addSupply");
@@ -188,17 +173,6 @@ function deleteLastSupply() {
     displayMedicalSupplies();
   }
 }
-
-function clearMedicalSupplies() {
-  document.getElementById("itemName").value = "";
-  document.getElementById("itemDate").value = "";
-  document.getElementById("prescribed").selectedIndex = 0;
-  document.getElementById("itemDoctor").value = "";
-  document.getElementById("itemAmount").value = "";
-  document.getElementById("itemSeller").value = "";
-  document.getElementById("itemName").focus();
-}
-
 const parkingExpenses = [];
 const addParkingButton = document.getElementById("addParking");
 const parkingBody = document.getElementById("parkingBody");
@@ -256,14 +230,6 @@ function deleteLastParking() {
   }
 }
 
-function clearParkingFields() {
-  document.getElementById("parkingAddress").value = "";
-  document.getElementById("parkingDate").value = "";
-  document.getElementById("parkingAmount").value = "";
-  document.getElementById("meterUsed").selectedIndex = 0;
-  document.getElementById("meterNumber").value = "";
-  document.getElementById("parkingAddress").focus();
-}
 
 const mileageRecords = [];
 const addMileageButton = document.getElementById("addMileage");
@@ -317,14 +283,6 @@ function deleteLastMileage() {
     mileageRecords.pop();
     displayMileage();
   }
-}
-
-function clearMileageFields() {
-  document.getElementById("appointmentDate").value = "";
-  document.getElementById("hospitalAddress").value = "";
-  document.getElementById("workplaceAddress").value = "";
-  document.getElementById("kmTravelled").value = "";
-  document.getElementById("appointmentDate").focus();
 }
 
 const travelRecords = [];
@@ -384,14 +342,7 @@ function deleteLastTravel() {
   }
 }
 
-function clearTravelFields() {
-  document.getElementById("travelDate").value = "";
-  document.getElementById("startingPoint").value = "";
-  document.getElementById("destination").value = "";
-  document.getElementById("transportType").selectedIndex = 0;
-  document.getElementById("travelFare").value = "";
-  document.getElementById("travelDate").focus();
-}
+
 function formatDate(dateString) {
   if (!dateString) return "";
   const date = new Date(dateString);
